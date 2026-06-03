@@ -1,2 +1,2 @@
 # My_Portfolio
-My personal portfolio website
+This was the first portfolio website I created and hosted through github 
